@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Operaciones con JavaScript</title>
+</head>
+<body>
+
+    <h1>Operaciones matemáticas</h1>
+
+    <button onclick="calcular()">Calcular</button>
+
+    <p id="resultado"></p>
+
+    <script>
+        function calcular() {
+            // Pedimos los números
+            let num1 = prompt("Introduce el primer número:");
+            let num2 = prompt("Introduce el segundo número:");
+
+            num1 = parseFloat(num1);
+            num2 = parseFloat(num2);
+
+            let producto = num1 * num2;
+            let division = num1 / num2;
+            let resta = num1 - num2;
+
+            document.getElementById("resultado").innerHTML =
+                "Producto: " + producto + "<br>" +
+                "División: " + division + "<br>" +
+                "Resta: " + resta;
+        }
+    </script>
+
+</body>
+</html>
